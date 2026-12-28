@@ -1,0 +1,11 @@
+/* Static-replica fix: the original Next.js site starts entrance-animated
+   blocks at opacity-0 + translate-y-8 and reveals them with JS hydration /
+   IntersectionObserver. Without that JS they stay invisible forever
+   (empty hero on mobile). Force exactly those content blocks visible.
+   Carousel slides use absolute + opacity-0 (no translate-y-8) and are
+   intentionally untouched, so crossfades still work. */
+.opacity-0.translate-y-8 {
+  opacity: 1 !important;
+  transform: none !important;
+  visibility: visible !important;
+}
