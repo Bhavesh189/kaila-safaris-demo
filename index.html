@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kaila Safaris Adventure — Authentic Safaris. Unforgettable Journeys.</title>
+<meta name="description" content="Premium Kenyan safaris and coastal escapes, tailor-made by Alphine Kaila. Maasai Mara, Amboseli, Samburu, Diani and Lamu.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400;1,9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#17251c; --green:#14261c; --green2:#1e3a2a; --sand:#f5eedd; --cream:#fbf7ec;
+  --ochre:#c08a2d; --ochre2:#a9761f; --muted:#5d6a5f; --line:#e3d9c2; --wa:#1faa55;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;line-height:1.12;font-weight:600}
+h2{font-size:clamp(1.9rem,4.5vw,2.9rem)}
+h2 em{font-style:italic;color:var(--ochre2)}
+.eyebrow{letter-spacing:.22em;text-transform:uppercase;font-size:.72rem;font-weight:700;color:var(--ochre2);margin-bottom:12px}
+.section{padding:84px 0}
+.lead{color:var(--muted);max-width:640px;margin-top:14px;font-size:1.05rem}
+
+.demo-bar{background:var(--ochre);color:#241a05;text-align:center;font-size:.82rem;font-weight:600;padding:8px 16px}
+nav{position:sticky;top:0;z-index:50;background:rgba(20,38,28,.96);color:var(--sand);backdrop-filter:blur(6px)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 20px;max-width:1160px;margin:0 auto}
+.brand{font-family:'Fraunces',serif;font-size:1.25rem;font-weight:600;letter-spacing:.01em}
+.brand span{color:var(--ochre)}
+.nav-links{display:flex;gap:26px;font-size:.92rem;font-weight:500}
+.nav-links a{opacity:.88}
+.nav-links a:hover{opacity:1;color:var(--ochre)}
+.btn{display:inline-flex;align-items:center;gap:9px;background:var(--wa);color:#fff;font-weight:600;
+  padding:13px 24px;border-radius:999px;font-size:.98rem;transition:transform .15s ease,background .15s ease}
+.btn:hover{background:#178a45;transform:translateY(-1px)}
+.btn.small{padding:9px 18px;font-size:.9rem}
+.btn.ghost{background:transparent;border:1.5px solid rgba(245,238,221,.7);color:var(--sand)}
+.btn.ghost:hover{background:rgba(245,238,221,.12)}
+.btn svg{flex:none}
+
+.hero{background:var(--green);color:var(--sand)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding:72px 0 84px}
+.hero h1{font-size:clamp(2.5rem,6vw,4.3rem)}
+.hero h1 em{font-style:italic;color:var(--ochre)}
+.hero p.sub{margin:22px 0 30px;font-size:1.13rem;color:#d9d2bd;max-width:520px}
+.hero-ctas{display:flex;gap:14px;flex-wrap:wrap}
+.hero-badges{display:flex;gap:26px;flex-wrap:wrap;margin-top:38px;font-size:.88rem;color:#cfc7ab}
+.hero-badges b{display:block;font-family:'Fraunces',serif;font-size:1.05rem;color:var(--sand);font-weight:600}
+.hero-img{border-radius:22px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.45)}
+.hero-img img{width:100%;height:100%;max-height:600px;object-fit:cover}
+.hero-cap{font-size:.82rem;color:#b9b096;margin-top:12px;text-align:right}
+
+.stats{background:var(--sand);border-bottom:1px solid var(--line)}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding:40px 0;text-align:center}
+.stats-grid .num{font-family:'Fraunces',serif;font-size:2.2rem;font-weight:600;color:var(--green2)}
+.stats-grid .lbl{font-size:.88rem;color:var(--muted);font-weight:600;letter-spacing:.04em;text-transform:uppercase}
+
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:44px}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;transition:transform .18s ease,box-shadow .18s ease}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(23,37,28,.13)}
+.card img{height:210px;width:100%;object-fit:cover}
+.card-body{padding:22px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card h3{font-size:1.35rem}
+.card .where{font-size:.8rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ochre2)}
+.card p{color:var(--muted);font-size:.96rem;flex:1}
+.card-foot{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:14px;margin-top:6px}
+.nights{font-size:.88rem;font-weight:600;color:var(--muted)}
+.price{font-family:'Fraunces',serif;font-weight:600;color:var(--green2)}
+.price small{display:block;font-family:'Inter',sans-serif;font-weight:500;color:var(--muted);font-size:.75rem;text-align:right}
+
+.pkg{background:var(--green);color:var(--sand)}
+.pkg .lead{color:#cfc7ab}
+.pkg .cards{margin-top:44px}
+.pkg-card{background:var(--green2);border:1px solid rgba(245,238,221,.14);border-radius:18px;padding:28px;display:flex;flex-direction:column;gap:6px}
+.pkg-card .tag{align-self:flex-start;background:var(--ochre);color:#241a05;font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 11px;border-radius:999px;margin-bottom:10px}
+.pkg-card h3{font-size:1.5rem}
+.pkg-card .meta{color:#cfc7ab;font-size:.92rem}
+.pkg-card ul{list-style:none;margin:14px 0 20px;flex:1}
+.pkg-card li{padding:6px 0 6px 26px;position:relative;color:#e7dfc8;font-size:.96rem}
+.pkg-card li::before{content:"✓";position:absolute;left:0;color:var(--ochre);font-weight:700}
+.pkg-price{font-family:'Fraunces',serif;font-size:1.6rem;font-weight:600}
+.pkg-price small{font-family:'Inter',sans-serif;font-size:.82rem;color:#cfc7ab;font-weight:500}
+.pkg-card .btn{margin-top:16px;justify-content:center}
+.note{margin-top:30px;font-size:.9rem;color:#b9b096;max-width:760px}
+
+.exp-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:44px}
+.exp{border:1px solid var(--line);background:#fff;border-radius:16px;padding:24px 20px}
+.exp .ic{font-size:1.5rem;color:var(--ochre2);margin-bottom:10px}
+.exp h3{font-size:1.12rem;margin-bottom:6px}
+.exp p{font-size:.92rem;color:var(--muted)}
+
+.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:52px;align-items:center}
+.about-img{border-radius:22px;overflow:hidden}
+.about-img img{width:100%;max-height:560px;object-fit:cover;object-position:top}
+.about p{color:var(--muted);margin-top:16px}
+.about blockquote{font-family:'Fraunces',serif;font-style:italic;font-size:1.35rem;color:var(--green2);
+  border-left:3px solid var(--ochre);padding-left:20px;margin:28px 0 10px;line-height:1.4}
+.about cite{font-style:normal;font-size:.9rem;color:var(--muted);font-weight:600}
+
+.why{background:var(--sand)}
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:44px}
+.why-card{background:var(--cream);border:1px solid var(--line);border-radius:18px;padding:30px 26px}
+.why-card h3{font-size:1.3rem;margin-bottom:10px}
+.why-card p{color:var(--muted);font-size:.97rem}
+
+.quotes{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:44px}
+.quote{background:#fff;border:1px solid var(--line);border-radius:18px;padding:32px}
+.quote p{font-family:'Fraunces',serif;font-size:1.18rem;line-height:1.5;color:var(--green2)}
+.quote .who{margin-top:20px;font-size:.9rem;color:var(--muted)}
+.quote .who b{color:var(--ink)}
+
+.contact{background:var(--green);color:var(--sand);text-align:center}
+.contact h2{max-width:640px;margin:0 auto}
+.contact .lead{margin:16px auto 32px;color:#cfc7ab}
+.contact .phone{margin-top:22px;font-size:1.05rem;color:#e7dfc8}
+.contact .phone a{color:var(--ochre);font-weight:700}
+footer{background:#0e1c13;color:#9aa78f;padding:36px 0;font-size:.88rem}
+.foot-in{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:60;background:var(--wa);color:#fff;width:58px;height:58px;
+  border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 26px rgba(0,0,0,.3)}
+
+@media(max-width:900px){
+  .hero-grid,.about-grid{grid-template-columns:1fr}
+  .cards,.why-grid{grid-template-columns:1fr 1fr}
+  .exp-grid{grid-template-columns:1fr 1fr}
+  .quotes{grid-template-columns:1fr}
+  .stats-grid{grid-template-columns:1fr 1fr}
+  .nav-links{display:none}
+  .section{padding:60px 0}
+}
+@media(max-width:560px){
+  .cards,.why-grid,.exp-grid{grid-template-columns:1fr}
+  .hero-grid{padding:48px 0 60px}
+}
+</style>
+</head>
+<body>
+
+<div class="demo-bar">Preview demo prepared for Kaila Safaris Adventure — rebuilt website concept, ready for your review</div>
+
+<nav>
+  <div class="nav-in">
+    <a class="brand" href="#">Kaila Safaris <span>Adventure</span></a>
+    <div class="nav-links">
+      <a href="#destinations">Destinations</a>
+      <a href="#packages">Safari Packages</a>
+      <a href="#about">About Alphine</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <a class="btn small" href="https://wa.me/254707445127?text=Hello%20Kaila%20Safaris%20Adventure%2C%20I%20would%20like%20to%20plan%20a%20Kenya%20safari." target="_blank" rel="noopener">WhatsApp Us</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">Kenya · Safari · Coast</div>
+      <h1>Authentic Safaris.<br><em>Unforgettable Journeys.</em></h1>
+      <p class="sub">Premium Kenyan safaris and coastal escapes — expertly curated, tailor-made journeys across Kenya's most iconic destinations, from the Maasai Mara to the shores of Lamu.</p>
+      <div class="hero-ctas">
+        <a class="btn" href="https://wa.me/254707445127?text=Hello%20Kaila%20Safaris%20Adventure%2C%20I%20would%20like%20to%20plan%20a%20Kenya%20safari." target="_blank" rel="noopener">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg>
+          Plan My Safari
+        </a>
+        <a class="btn ghost" href="#packages">View Safari Packages</a>
+      </div>
+      <div class="hero-badges">
+        <div><b>Tailor-Made</b>Every safari crafted for you</div>
+        <div><b>Best Price</b>Guarantee</div>
+        <div><b>24/7</b>Travel support</div>
+      </div>
+    </div>
+    <div>
+      <div class="hero-img"><img src="images/hero.jpg" alt="Lionesses resting on the Maasai Mara savanna"></div>
+      <div class="hero-cap">Maasai Mara · Kenya</div>
+    </div>
+  </div>
+</header>
+
+<section class="stats">
+  <div class="wrap stats-grid">
+    <div><div class="num">500+</div><div class="lbl">Happy Travelers</div></div>
+    <div><div class="num">12</div><div class="lbl">Destinations</div></div>
+    <div><div class="num">100%</div><div class="lbl">Tailor-Made</div></div>
+    <div><div class="num">24/7</div><div class="lbl">Travel Support</div></div>
+  </div>
+</section>
+
+<section class="section" id="destinations">
+  <div class="wrap">
+    <div class="eyebrow">Destinations</div>
+    <h2>Kenya's most <em>iconic destinations</em></h2>
+    <p class="lead">From the legendary Maasai Mara to the pristine shores of Lamu — explore Kenya's extraordinary diversity of wildlife, landscapes and coastal beauty.</p>
+    <div class="cards">
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1730101702876-f0bad938aa6e?auto=format&fit=crop&w=1100&q=80" alt="Lions on the Maasai Mara savannah at golden hour" loading="lazy">
+        <div class="card-body">
+          <div class="where">National Reserve</div>
+          <h3>Maasai Mara</h3>
+          <p>Kenya's most iconic reserve, home to the Great Wildebeest Migration and the Big Five.</p>
+          <div class="card-foot"><span class="nights">3 – 4 Nights</span><span class="price"><small>From</small>USD 1,200</span></div>
+        </div>
+      </article>
+      <article class="card">
+        <img src="images/amboseli.jpg" alt="Elephants in Amboseli with Mount Kilimanjaro in the background" loading="lazy">
+        <div class="card-body">
+          <div class="where">National Park</div>
+          <h3>Amboseli</h3>
+          <p>Iconic elephant herds against the backdrop of snow-capped Mount Kilimanjaro.</p>
+          <div class="card-foot"><span class="nights">2 – 3 Nights</span><span class="price"><small>From</small>USD 1,200</span></div>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1684771352844-f00cb9247689?auto=format&fit=crop&w=1100&q=80" alt="Samburu landscape with acacia trees" loading="lazy">
+        <div class="card-body">
+          <div class="where">National Reserve</div>
+          <h3>Samburu</h3>
+          <p>Northern Kenya's rugged wilderness, home to rare species found nowhere else.</p>
+          <div class="card-foot"><span class="nights">2 – 3 Nights</span><span class="price"><small>From</small>USD 1,400</span></div>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1559827260-dc66d52bef19?auto=format&fit=crop&w=1100&q=80" alt="White sand beach and turquoise ocean on the Kenyan coast" loading="lazy">
+        <div class="card-body">
+          <div class="where">South Coast</div>
+          <h3>Diani Beach</h3>
+          <p>Award-winning white sand beach with luxury resorts and water sports on the south coast.</p>
+          <div class="card-foot"><span class="nights">3 – 4 Nights</span><span class="price"><small>From</small>USD 1,400</span></div>
+        </div>
+      </article>
+      <article class="card">
+        <img src="images/lamu.jpg" alt="Lamu Island on the Kenyan coast" loading="lazy">
+        <div class="card-body">
+          <div class="where">UNESCO World Heritage</div>
+          <h3>Lamu Island</h3>
+          <p>Ancient Swahili culture, dhow sailing and timeless island beauty on the northern coast.</p>
+          <div class="card-foot"><span class="nights">3 – 4 Nights</span><span class="price"><small>From</small>USD 1,600</span></div>
+        </div>
+      </article>
+      <article class="card">
+        <img src="images/maasai.jpg" alt="Maasai people in traditional attire during a cultural ceremony" loading="lazy">
+        <div class="card-body">
+          <div class="where">Cultural Experience</div>
+          <h3>Maasai Culture</h3>
+          <p>Immerse yourself in Maasai traditions — village visits, beadwork and warrior ceremonies.</p>
+          <div class="card-foot"><span class="nights">Add to any safari</span><span class="price"><small>Ask us</small>Custom quote</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section pkg" id="packages">
+  <div class="wrap">
+    <div class="eyebrow">Safari Packages</div>
+    <h2>Curated <em>Kenya safaris</em></h2>
+    <p class="lead">From intimate wildlife safaris to grand Kenya adventures and exclusive family tent packages — every journey is crafted to your vision.</p>
+    <div class="cards">
+      <article class="pkg-card">
+        <span class="tag">Most Popular</span>
+        <h3>Maasai Mara Classic</h3>
+        <div class="meta">Wildlife Safari · 3 Nights</div>
+        <ul>
+          <li>Big Five game drives</li>
+          <li>Luxury tented camp</li>
+          <li>Expert naturalist guide</li>
+          <li>All meals included</li>
+        </ul>
+        <div class="pkg-price">USD 1,200 <small>from · per person</small></div>
+        <a class="btn" href="https://wa.me/254707445127?text=Hello%2C%20I%20am%20interested%20in%20the%20Maasai%20Mara%20Classic%20safari." target="_blank" rel="noopener">Book This Safari</a>
+      </article>
+      <article class="pkg-card">
+        <span class="tag">Combined Safari</span>
+        <h3>Amboseli &amp; Tsavo</h3>
+        <div class="meta">Combined Safari · 4 Nights</div>
+        <ul>
+          <li>Kilimanjaro views</li>
+          <li>Red elephant herds</li>
+          <li>Luxury lodge stays</li>
+          <li>Private game drives</li>
+        </ul>
+        <div class="pkg-price">USD 1,800 <small>from · per person</small></div>
+        <a class="btn" href="https://wa.me/254707445127?text=Hello%2C%20I%20am%20interested%20in%20the%20Amboseli%20and%20Tsavo%20safari." target="_blank" rel="noopener">Book This Safari</a>
+      </article>
+      <article class="pkg-card">
+        <span class="tag">Best Value</span>
+        <h3>Safari &amp; Beach Escape</h3>
+        <div class="meta">Safari + Coastal · 4 Nights</div>
+        <ul>
+          <li>Maasai Mara safari</li>
+          <li>Diani Beach resort</li>
+          <li>Snorkelling &amp; water sports</li>
+          <li>Private transfers</li>
+        </ul>
+        <div class="pkg-price">USD 2,400 <small>from · per person</small></div>
+        <a class="btn" href="https://wa.me/254707445127?text=Hello%2C%20I%20am%20interested%20in%20the%20Safari%20and%20Beach%20Escape." target="_blank" rel="noopener">Book This Safari</a>
+      </article>
+      <article class="pkg-card">
+        <span class="tag">Premium</span>
+        <h3>Kenya Grand Safari</h3>
+        <div class="meta">Premium Safari · 4 Nights</div>
+        <ul>
+          <li>Mara + Amboseli + Samburu</li>
+          <li>Luxury lodges throughout</li>
+          <li>Fly-in options available</li>
+          <li>Cultural experiences</li>
+        </ul>
+        <div class="pkg-price">USD 3,500 <small>from · per person</small></div>
+        <a class="btn" href="https://wa.me/254707445127?text=Hello%2C%20I%20am%20interested%20in%20the%20Kenya%20Grand%20Safari." target="_blank" rel="noopener">Book This Safari</a>
+      </article>
+      <article class="pkg-card">
+        <span class="tag">Coastal Luxury</span>
+        <h3>Lamu Island Retreat</h3>
+        <div class="meta">Coastal Luxury · 3 Nights</div>
+        <ul>
+          <li>UNESCO heritage island</li>
+          <li>Dhow sailing</li>
+          <li>Swahili culture tours</li>
+          <li>Boutique hotel stay</li>
+        </ul>
+        <div class="pkg-price">USD 1,600 <small>from · per person</small></div>
+        <a class="btn" href="https://wa.me/254707445127?text=Hello%2C%20I%20am%20interested%20in%20the%20Lamu%20Island%20Retreat." target="_blank" rel="noopener">Book This Safari</a>
+      </article>
+      <article class="pkg-card">
+        <span class="tag">Family Special</span>
+        <h3>Family Tent Package</h3>
+        <div class="meta">Family Safari · 3–4 Nights</div>
+        <ul>
+          <li>Exclusive family tent</li>
+          <li>Child-friendly activities</li>
+          <li>Dedicated family guide</li>
+          <li>All-inclusive</li>
+        </ul>
+        <div class="pkg-price">USD 8,000 <small>from · family package</small></div>
+        <a class="btn" href="https://wa.me/254707445127?text=Hello%2C%20I%20am%20interested%20in%20the%20Family%20Tent%20Package." target="_blank" rel="noopener">Book This Safari</a>
+      </article>
+    </div>
+    <p class="note">All prices are indicative. Final pricing varies according to destination, accommodation, travel dates, number of guests and itinerary. Contact us for a personalised quote.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="eyebrow">Signature Experiences</div>
+    <h2>Beyond the game drive, <em>into the soul of Africa</em></h2>
+    <div class="exp-grid">
+      <div class="exp"><div class="ic">✦</div><h3>Luxury Safaris</h3><p>The finest lodges and tented camps with world-class service and exclusive game drives.</p></div>
+      <div class="exp"><div class="ic">◈</div><h3>Private Safaris</h3><p>Exclusive private game drives with dedicated guides, tailored to your schedule and interests.</p></div>
+      <div class="exp"><div class="ic">♥</div><h3>Family Safaris</h3><p>Unforgettable family adventures with child-friendly activities, family tents and expert guides.</p></div>
+      <div class="exp"><div class="ic">❤</div><h3>Honeymoon Safaris</h3><p>Romantic bush escapes with private dinners under the stars, sundowners and intimate lodges.</p></div>
+      <div class="exp"><div class="ic">○</div><h3>Wildlife Safaris</h3><p>Track the Big Five and witness the Great Migration with expert naturalist guides.</p></div>
+      <div class="exp"><div class="ic">◎</div><h3>Safari &amp; Beach</h3><p>The ultimate Kenya experience — combine a wildlife safari with a coastal beach escape.</p></div>
+      <div class="exp"><div class="ic">△</div><h3>Bird Watching</h3><p>Over 1,100 bird species across Kenya's diverse habitats, wetlands and forests.</p></div>
+      <div class="exp"><div class="ic">▶</div><h3>Airport Transfers</h3><p>Safe, punctual, hassle-free arrivals and departures with private drivers.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="about" style="padding-top:0">
+  <div class="wrap about-grid">
+    <div class="about-img"><img src="images/founder.jpg" alt="Alphine Kaila, Founder of Kaila Safaris Adventure" loading="lazy"></div>
+    <div class="about">
+      <div class="eyebrow">About Kaila Safaris Adventure</div>
+      <h2>Meet <em>Alphine Kaila</em></h2>
+      <p><strong>Alphine Kaila</strong> is the founder of Kaila Safaris Adventure and a Kenyan tourism and hospitality professional dedicated to delivering authentic safari experiences across Kenya.</p>
+      <p>With a deep passion for Kenya's wildlife, landscapes and cultures, Alphine established Kaila Safaris Adventure to offer travellers a genuine connection to Africa — one that goes beyond the ordinary and leaves a lasting impression.</p>
+      <p>Her approach is rooted in responsible tourism and community support. Every safari is crafted with care, ensuring guests experience the very best of Kenya while contributing positively to the communities and environments they visit.</p>
+      <blockquote>“Every safari is a story waiting to be written. We are here to make yours unforgettable.”</blockquote>
+      <cite>— Alphine Kaila, Founder</cite>
+    </div>
+  </div>
+</section>
+
+<section class="section why">
+  <div class="wrap">
+    <div class="eyebrow">Why Travel With Us</div>
+    <h2>Crafted by explorers, <em>trusted by travelers</em></h2>
+    <div class="why-grid">
+      <div class="why-card">
+        <h3>Fully Licensed &amp; Insured</h3>
+        <p>Registered with Kenya Tourism Board. Your journey is protected end-to-end.</p>
+      </div>
+      <div class="why-card">
+        <h3>Expert Local Guides</h3>
+        <p>Knowledgeable guides with deep local expertise and genuine passion for Kenya's wildlife.</p>
+      </div>
+      <div class="why-card">
+        <h3>Handpicked Lodges</h3>
+        <p>From luxury tented camps to beachfront villas, only the finest partners make our list.</p>
+      </div>
+    </div>
+    <div class="quotes">
+      <div class="quote">
+        <p>“Absolutely phenomenal experience with Kaila Safaris! Our guide was incredibly knowledgeable and passionate about wildlife conservation. We witnessed the Great Migration crossing — something I will never forget.”</p>
+        <div class="who"><b>Jennifer M.</b> · London, United Kingdom · Maasai Mara Safari</div>
+      </div>
+      <div class="quote">
+        <p>“Alphine and her team made our honeymoon safari an absolute dream. Waking up to lions just outside the tent, sundowners on the Mara plains — every detail was perfect.”</p>
+        <div class="who"><b>Sarah &amp; James Thompson</b> · Maasai Mara, Kenya</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section contact" id="contact">
+  <div class="wrap">
+    <div class="eyebrow">Get In Touch</div>
+    <h2>Plan your <em>Kenya safari</em></h2>
+    <p class="lead">Ready to experience the magic of Kenya? Contact Kaila Safaris Adventure and let us craft your perfect safari journey. We respond promptly to all enquiries.</p>
+    <a class="btn" href="https://wa.me/254707445127?text=Hello%20Kaila%20Safaris%20Adventure%2C%20I%20would%20like%20to%20plan%20a%20Kenya%20safari." target="_blank" rel="noopener">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg>
+      Chat on WhatsApp
+    </a>
+    <div class="phone">Phone / WhatsApp: <a href="tel:+254707445127">+254 707 445 127</a></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot-in">
+    <div><strong style="color:var(--sand)">Kaila Safaris Adventure</strong> · Kailasafarisadventure.com · Founder: Alphine Kaila</div>
+    <div>Preview demo prepared for Kaila Safaris Adventure. Final site will be published on your own domain and hosting.</div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/254707445127?text=Hello%20Kaila%20Safaris%20Adventure%2C%20I%20would%20like%20to%20plan%20a%20Kenya%20safari." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg>
+</a>
+
+</body>
+</html>
